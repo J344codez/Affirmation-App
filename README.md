@@ -2,8 +2,6 @@
 
 A Java Swing desktop app that gives you a personal affirmation. Enter your name, pick a topic, and the app picks a random affirmation from a library of 1,400 and shows it to you by name.
 
-![Affirmation App demo](demo.mp4)
-
 ## Features
 
 - Four topics, each with its own library of affirmations:
